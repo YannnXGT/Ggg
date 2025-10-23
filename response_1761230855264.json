@@ -1,0 +1,134 @@
+{
+  "ok": true,
+  "result": [
+    {
+      "title": "Boruto: Naruto the Movie",
+      "detailUrl": "https://myanimelist.net/anime/28755/Boruto__Naruto_the_Movie",
+      "thumbnailUrl": "https://cdn.myanimelist.net/images/anime/4/78280.jpg",
+      "synopsis": "The spirited Boruto Uzumaki, son of Seventh Hokage Naruto, is a skilled ninja who possesses the same brashness and passion his father once had. However, the constant absence of his father, who is busy with his Hokage duties, puts a damper on Boruto's fire. Upon learning that his father will watch the aspiring ninjas who will participate in the upcoming Chunin exams, Boruto is driven to prove to him that he is worthy of his attention. In order to do so, he enlists the help of Naruto's childhood friend and rival, Sasuke Uchiha. \n\nThe Chunin exams begin and progress smoothly, until suddenly, the Konohagakure is attacked by a new foe that threatens the long-standing peace of the village. Now facing real danger, Naruto and his comrades must work together to protect the future of their cherished home and defeat the evil that terrorizes their world. As this battle ensues, Boruto comes to realize the struggles his father once experienced—and what it truly means to be a ninja.\n\n[Written by MAL Rewrite]",
+      "characters": [
+        {
+          "name": "Uchiha, Sasuke",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/9/131317.jpg?s=9705c17dba36c2edebded3a72dc1a46e"
+        },
+        {
+          "name": "Uchiha, Sarada",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/5/292448.jpg?s=2325bf125a1bec74b888defa4c5bb02a"
+        },
+        {
+          "name": "Uzumaki, Naruto",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/2/284121.jpg?s=3ebac88ad166bf105d8f04894f3fb469"
+        },
+        {
+          "name": "Uzumaki, Boruto",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/2/292447.jpg?s=2268c929ed1ef587e1bf253043b7c542"
+        },
+        {
+          "name": "Aburame, Shino",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/16/292449.jpg?s=f7b8f2084a65d22cd9381f25a55f8b2f"
+        },
+        {
+          "name": "Akimichi, Chouchou",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/3/297478.jpg?s=dde8553e8974bc9ce69ac5a82fd33447"
+        },
+        {
+          "name": "Choujuurou",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/6/232239.jpg?s=365a287b1eff38c301511d94f6abd268"
+        },
+        {
+          "name": "Darui",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/16/293381.jpg?s=c007249ae2da00233ee2b2bf561323a8"
+        },
+        {
+          "name": "Gaara",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/10/293375.jpg?s=ceeb8ed1578737104c8e347ab7a52101"
+        },
+        {
+          "name": "Gyuuki",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/3/293374.jpg?s=bfb638d2d6e7ba4d897049e327e28abc"
+        },
+        {
+          "name": "Haruno, Sakura",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/9/69275.jpg?s=36c4ad9f4440d77918c34c49870e719c"
+        },
+        {
+          "name": "Hyuuga, Hinata",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/6/278736.jpg?s=efc87a537d323edc47900cb08e1722c9"
+        },
+        {
+          "name": "Inuzuka, Kiba",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/11/131217.jpg?s=d3bc94609e7a552ec522daf99834c21a"
+        },
+        {
+          "name": "Killer Bee",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/2/128072.jpg?s=0253bf1db4c6aa0f46b3765350c530a2"
+        },
+        {
+          "name": "Kurama",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/5/232183.jpg?s=4ab26e80928ae4a0a667ea3f21f72492"
+        },
+        {
+          "name": "Kurotsuchi",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/11/110597.jpg?s=5443cb7be0337b24a7a3f42313250526"
+        },
+        {
+          "name": "Lee, Rock",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/13/433353.jpg?s=c2099a6532ecf14f4cf233c4cbd6532f"
+        },
+        {
+          "name": "Mitsuki",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/13/435397.jpg?s=5cf8eabc3afce93f474d636c44f18a8b"
+        },
+        {
+          "name": "Nara, Shikadai",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/10/297481.jpg?s=411e200f498bda33f2ce34b88df4a117"
+        },
+        {
+          "name": "Nara, Shikamaru",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/3/131315.jpg?s=a800fe970f638eae38b1e50d3471121d"
+        },
+        {
+          "name": "Ootsutsuki, Momoshiki",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/13/443572.jpg?s=997d0d5b40d6c675c05ac735381d4fa6"
+        },
+        {
+          "name": "Ootsutsuki, Kinshiki",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/15/386024.jpg?s=31819f93a01110f1f8bc2f6b14cb7b83"
+        },
+        {
+          "name": "Sai",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/3/36032.jpg?s=3b8e83c47efda2c5b93843f9a0c09fc3"
+        },
+        {
+          "name": "Sarutobi, Konohamaru",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/7/109419.jpg?s=818d5a433ba71a276feb67578ccf711a"
+        },
+        {
+          "name": "Tenten",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/16/110946.jpg?s=babf65fba5bfda45c8c6dc400669b6cb"
+        },
+        {
+          "name": "Toono, Katasuke",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/15/330449.jpg?s=d99a77a6ecd89bc20935cbb1a67586ca"
+        },
+        {
+          "name": "Umino, Iruka",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/10/100216.jpg?s=8ce41c2857b1d19260f46e114cc9d158"
+        },
+        {
+          "name": "Uzumaki, Himawari",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/7/504694.jpg?s=b1411783f2d2218f1298db68811cd456"
+        },
+        {
+          "name": "Yamanaka, Inojin",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/7/297480.jpg?s=6a706b86fba2174c1d69e57efce52a27"
+        },
+        {
+          "name": "Yurui",
+          "photoUrl": "https://cdn.myanimelist.net/r/42x62/images/characters/5/362443.jpg?s=f81336cef159309b78b6e596e21ad455"
+        }
+      ]
+    }
+  ],
+  "creator": "@surtalogi_"
+}
